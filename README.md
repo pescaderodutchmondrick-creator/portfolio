@@ -1,7 +1,5 @@
 # Hi, I'm Dutch Mondrick M. Pescadero 👋
 
-![Portfolio Banner](modern-abstract-dark-violate-pink-background_84443-2784.jpg)
-
 ## About Me
 
 I am a Bachelor of Science in Information Technology (BSIT) student currently completing my first year and preparing to enter my second year in college. I am passionate about technology, programming, and continuous learning. I enjoy exploring new skills, solving problems, and developing projects that help me grow as a future IT professional.
@@ -26,6 +24,8 @@ I am a Bachelor of Science in Information Technology (BSIT) student currently co
 ### Traditional Hat for PE Dance Performance
 
 During my first year in college, I participated in a PE dance performance where we prepared and used traditional hats as part of our cultural presentation. This experience helped me develop teamwork, creativity, discipline, and confidence while working with my classmates.
+
+![Traditional Hat Project](hat-project.jpg)
 
 ## Career Goals
 
