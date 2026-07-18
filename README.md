@@ -25,7 +25,7 @@ I am a Bachelor of Science in Information Technology (BSIT) student currently co
 
 During my first year in college, I participated in a PE dance performance where we prepared and used traditional hats as part of our cultural presentation. This experience helped me develop teamwork, creativity, discipline, and confidence while working with my classmates.
 
-![Traditional Hat Project](hat-project.jpg)
+![Hat Project](images/hat-project.jpg)
 
 ## Career Goals
 
